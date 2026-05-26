@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Salon | Premium Hair & Beauty</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-spa"></i></span> 
+                GLOW <span class="logo-highlight">SALON</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#stylists">Stylists</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+            </ul>
+
+            <a href="#book" class="book-btn-nav">Book Now</a>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+        </div>
+    </nav>
+
+    <header id="home" class="hero-slider">
+        <div class="slider-container">
+            
+            <div class="slide active">
+                <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1920&auto=format&fit=crop');"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <span class="slide-subtitle">Welcome to Glow</span>
+                    <h2>Experience True Elegance</h2>
+                    <a href="#book" class="btn-gold">Book an Appointment</a>
+                </div>
+            </div>
+
+            <div class="slide">
+                <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1583743599150-3b6048ecf084?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <span class="slide-subtitle">Expert Stylists</span>
+                    <h2>Masterful Hair Design</h2>
+                    <a href="#services" class="btn-gold">Our Services</a>
+                </div>
+            </div>
+
+            <div class="slide">
+                <div class="slide-bg" style="background-image: url('https://plus.unsplash.com/premium_photo-1676677522880-639b99b1f27b?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <span class="slide-subtitle">Ultimate Relaxation</span>
+                    <h2>Rejuvenating Treatments</h2>
+                    <a href="#services" class="btn-gold">Discover the Spa</a>
+                </div>
+            </div>
+
+            <div class="slide">
+                <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=1920&auto=format&fit=crop');"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-content">
+                    <span class="slide-subtitle">Special Occasions</span>
+                    <h2>Flawless Bridal Beauty</h2>
+                    <a href="#gallery" class="btn-gold">View Portfolio</a>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="arrow prev-arrow"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="arrow next-arrow"><i class="fa-solid fa-chevron-right"></i></button>
+
+        <div class="slider-indicators">
+            <div class="dot active" data-index="0"></div>
+            <div class="dot" data-index="1"></div>
+            <div class="dot" data-index="2"></div>
+            <div class="dot" data-index="3"></div>
+        </div>
+    </header>
+
+    <section id="about" class="about-section">
+        <div class="about-container">
+            
+            <div class="about-image-wrapper reveal-on-scroll">
+                <div class="about-image-offset"></div>
+                <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?q=80&w=800&auto=format&fit=crop" alt="Elegant salon interior" class="about-image">
+                
+                <div class="experience-badge">
+                    <span class="years">15+</span>
+                    <span class="text">Years of<br>Excellence</span>
+                </div>
+            </div>
+
+            <div class="about-content reveal-on-scroll delay-2">
+                <span class="section-subtitle">Our Story</span>
+                <h2 class="section-title">Elevating Beauty,<br>Defining Style</h2>
+                
+                <p class="about-text">
+                    Founded on the belief that beauty is an art form, Glow Salon has been a sanctuary of elegance and transformation. We blend cutting-edge techniques with timeless style to create looks that are uniquely yours.
+                </p>
+                <p class="about-text">
+                    Our master stylists and therapists are dedicated to providing an unparalleled experience in a relaxing, luxurious atmosphere. From the moment you step through our doors, your journey to elevated beauty begins.
+                </p>
+                
+                <div class="signature">
+                    <span class="founder-name">Elena Rossi</span>
+                    <span class="founder-title">Founder & Master Stylist</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="services" class="trending-services">
+        <div class="services-container">
+            
+            <div class="section-header reveal-on-scroll">
+                <span class="section-subtitle">The Menu</span>
+                <h2 class="section-title">Curated Salon Experiences</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="service-grid-advanced">
+                
+                <div class="adv-service-card reveal-on-scroll delay-1">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?q=80&w=600&auto=format&fit=crop" alt="Balayage Hair Color">
+                    </div>
+                    <div class="service-content">
+                        <h3>Custom Balayage</h3>
+                        <p>Seamless, hand-painted highlights tailored to your natural fall for a sun-kissed, dimensional glow.</p>
+                        <div class="service-footer">
+                            <span class="price">From $220</span>
+                            <a href="#book" class="book-link">Book <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="adv-service-card reveal-on-scroll delay-2">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=600&auto=format&fit=crop" alt="Japanese Head Spa">
+                    </div>
+                    <div class="service-content">
+                        <h3>Japanese Scalp Spa</h3>
+                        <p>A trending, deeply relaxing scalp detoxification and massage to promote healthy hair growth and relieve stress.</p>
+                        <div class="service-footer">
+                            <span class="price">From $150</span>
+                            <a href="#book" class="book-link">Book <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="adv-service-card reveal-on-scroll delay-3">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=600&auto=format&fit=crop" alt="Hair Extensions">
+                    </div>
+                    <div class="service-content">
+                        <h3>Hand-Tied Extensions</h3>
+                        <p>Premium, ethically sourced hair extensions for invisible, damage-free volume and length.</p>
+                        <div class="service-footer">
+                            <span class="price">Consultation</span>
+                            <a href="#book" class="book-link">Book <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+              <!-- Service 4: Keratin -->
+                <div class="adv-service-card reveal-on-scroll delay-4">
+                    <div class="service-img-wrapper">
+                        <!-- Updated Image: Sleek, smooth hair -->
+                        <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&q=80" alt="Sleek and Smooth Hair">
+                    </div>
+                    <div class="service-content">
+                        <h3>Keratin Smoothing</h3>
+                        <p>Eliminate frizz and cut your styling time in half with our advanced, formaldehyde-free smoothing treatments.</p>
+                        <div class="service-footer">
+                            <span class="price">From $250</span>
+                            <a href="#book" class="book-link">Book <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="adv-service-card reveal-on-scroll delay-1">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1599305090598-fe179d501227?q=80&w=600&auto=format&fit=crop" alt="Haircut">
+                    </div>
+                    <div class="service-content">
+                        <h3>Precision Cut & Style</h3>
+                        <p>Bespoke haircutting tailored to your face shape and lifestyle, finished with our signature bouncy blowout.</p>
+                        <div class="service-footer">
+                            <span class="price">From $95</span>
+                            <a href="#book" class="book-link">Book <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="adv-service-card reveal-on-scroll delay-2">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?q=80&w=600&auto=format&fit=crop" alt="Hair Treatment">
+                    </div>
+                    <div class="service-content">
+                        <h3>Olaplex Bond Building</h3>
+                        <p>A molecular-level hair repair treatment that restores compromised hair, adding incredible shine and strength.</p>
+                        <div class="service-footer">
+                            <span class="price">From $60</span>
+                            <a href="#book" class="book-link">Book <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="adv-service-card reveal-on-scroll delay-3">
+                    <div class="service-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=600&auto=format&fit=crop" alt="Bridal Hair">
+                    </div>
+                    <div class="service-content">
+                        <h3>Bridal Styling</h3>
+                        <p>Flawless, long-lasting hair design for your special day. Includes a comprehensive trial and consultation.</p>
+                        <div class="service-footer">
+                            <span class="price">From $180</span>
+                            <a href="#book" class="book-link">Book <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="adv-service-card reveal-on-scroll delay-4">
+                    <div class="service-img-wrapper">
+                        <img src="https://plus.unsplash.com/premium_photo-1663050996462-4671145bf66f?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Lashes and Brows">
+                    </div>
+                    <div class="service-content">
+                        <h3>Brow Lamination & Lash Lift</h3>
+                        <p>Wake up ready. Enhance your natural features with our long-lasting lash lifting and brow shaping services.</p>
+                        <div class="service-footer">
+                            <span class="price">From $110</span>
+                            <a href="#book" class="book-link">Book <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="stylists" class="stylists-section">
+        <div class="stylists-container">
+            
+            <div class="section-header reveal-on-scroll">
+                <span class="section-subtitle">Meet The Artists</span>
+                <h2 class="section-title">Our Master Stylists</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="team-grid">
+                
+                <div class="stylist-card reveal-on-scroll delay-1">
+                    <div class="stylist-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=600&q=80" alt="Elena Rossi - Master Stylist">
+                        
+                        <div class="stylist-social-overlay">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                    <div class="stylist-info">
+                        <h3 class="stylist-name">Elena Rossi</h3>
+                        <span class="stylist-role">Founder & Master Colorist</span>
+                        <p class="stylist-bio">Specializes in lived-in balayage and complete color corrections.</p>
+                        <a href="#book" class="stylist-book-link">Book Elena</a>
+                    </div>
+                </div>
+
+                <div class="stylist-card reveal-on-scroll delay-2">
+                    <div class="stylist-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1595959183082-7b570b7e08e2?auto=format&fit=crop&w=600&q=80" alt="Marcus Chen - Precision Cutter">
+                        
+                        <div class="stylist-social-overlay">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                        </div>
+                    </div>
+                    <div class="stylist-info">
+                        <h3 class="stylist-name">Marcus Chen</h3>
+                        <span class="stylist-role">Lead Cutting Director</span>
+                        <p class="stylist-bio">Renowned for bespoke bobs, precision shaping, and effortless texture.</p>
+                        <a href="#book" class="stylist-book-link">Book Marcus</a>
+                    </div>
+                </div>
+
+                <div class="stylist-card reveal-on-scroll delay-3">
+                    <div class="stylist-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="Sophia Laurent - Extension Specialist">
+                        
+                        <div class="stylist-social-overlay">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                    <div class="stylist-info">
+                        <h3 class="stylist-name">Sophia Laurent</h3>
+                        <span class="stylist-role">Extension Specialist</span>
+                        <p class="stylist-bio">Creates flawless, invisible volume using ethically sourced hand-tied wefts.</p>
+                        <a href="#book" class="stylist-book-link">Book Sophia</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Gallery / Portfolio Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="gallery-container">
+            
+            <div class="section-header reveal-on-scroll">
+                <span class="section-subtitle">The Portfolio</span>
+                <h2 class="section-title">Our Masterpieces</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <!-- Asymmetrical CSS Grid -->
+            <div class="gallery-grid">
+                
+                <!-- Gallery Item 1 (Large Featured) -->
+                <div class="gallery-item item-large reveal-on-scroll delay-1">
+                    <img src="https://plus.unsplash.com/premium_photo-1664048713258-a1844e3d337f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Beautiful balayage waves">
+                    <div class="gallery-overlay">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 (Standard) -->
+                <div class="gallery-item reveal-on-scroll delay-2">
+                    <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=600&q=80" alt="Luxury salon interior">
+                    <div class="gallery-overlay">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 (Tall Portrait) -->
+                <div class="gallery-item item-tall reveal-on-scroll delay-3">
+                    <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=600&q=80" alt="Elegant bridal updo">
+                    <div class="gallery-overlay">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 (Standard) -->
+                <div class="gallery-item reveal-on-scroll delay-1">
+                    <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=600&q=80" alt="Hair coloring process">
+                    <div class="gallery-overlay">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 (Wide Landscape) -->
+                <div class="gallery-item item-wide reveal-on-scroll delay-2">
+                    <img src="https://images.unsplash.com/photo-1605980776566-0486c3ac7617?auto=format&fit=crop&w=800&q=80" alt="Seamless hair extensions">
+                    <div class="gallery-overlay">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 (Standard) -->
+                <div class="gallery-item reveal-on-scroll delay-3">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" alt="Professional salon tools">
+                    <div class="gallery-overlay">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Call to Action below gallery -->
+            <div class="gallery-footer reveal-on-scroll">
+                <a href="#" class="btn-outline-gold">Follow Us on Instagram</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Testimonials & CTA Section -->
+    <section id="reviews" class="reviews-section">
+        <div class="reviews-container reveal-on-scroll">
+            
+            <span class="section-subtitle">Client Love</span>
+            <h2 class="section-title text-light">Real Transformations</h2>
+            <div class="title-divider"></div>
+
+            <!-- Auto-rotating Reviews -->
+            <div class="testimonial-slider">
+                
+                <!-- Review 1 -->
+                <div class="review-slide active">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="review-text">"Absolutely the best salon experience I've ever had. Elena and her team transformed my damaged hair into a silky, beautiful balayage. The scalp massage was heavenly!"</p>
+                    <span class="client-name">— Sarah M.</span>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-slide">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="review-text">"I drove an hour just to get my extensions done here, and it was worth every minute. They blend seamlessly with my natural hair. The luxury and attention to detail are unmatched."</p>
+                    <span class="client-name">— Jessica T.</span>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-slide">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="review-text">"I booked the bridal package for me and my bridesmaids. The team was punctual, calming, and made us all look flawless. My hair held perfectly the entire night!"</p>
+                    <span class="client-name">— Emily R.</span>
+                </div>
+
+            </div>
+
+            <!-- Review Dots -->
+            <div class="review-dots">
+                <span class="r-dot active" data-review="0"></span>
+                <span class="r-dot" data-review="1"></span>
+                <span class="r-dot" data-review="2"></span>
+            </div>
+
+            <!-- Engagement CTA -->
+            <div class="engagement-cta">
+                <h3>Ready for your Glow Up?</h3>
+                <p>New clients receive a complimentary deep conditioning treatment with their first color service.</p>
+                <a href="#book" class="btn-gold-solid">Claim Offer & Book Now</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Premium Footer Section -->
+    <footer id="contact" class="footer-section">
+        
+        <!-- Newsletter VIP Signup -->
+        <div class="footer-newsletter reveal-on-scroll">
+            <div class="newsletter-content">
+                <h3>Join the Glow VIP List</h3>
+                <p>Subscribe to receive exclusive offers, beauty tips, and early access to bookings.</p>
+            </div>
+            <form class="newsletter-form" action="#" method="POST">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn-gold-submit">Subscribe</button>
+            </form>
+        </div>
+
+        <!-- Main Footer Grid -->
+        <div class="footer-container reveal-on-scroll delay-1">
+            
+            <!-- Column 1: Brand Info -->
+            <div class="footer-column brand-col">
+                <a href="#" class="footer-logo">
+                    <span class="logo-icon"><i class="fa-solid fa-spa"></i></span> 
+                    GLOW <span class="logo-highlight">SALON</span>
+                </a>
+                <p class="brand-desc">Redefining luxury hair and beauty. Experience personalized care in an atmosphere of pure relaxation and elegance.</p>
+                
+                <!-- Social Icons -->
+                <div class="footer-socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+
+            <!-- Column 2: Contact & Location -->
+            <div class="footer-column">
+                <h4 class="footer-heading">Contact Us</h4>
+                <ul class="footer-list contact-list">
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>123 Luxury Lane, Suite 400<br>Beverly Hills, CA 90210</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <a href="tel:+1234567890">(555) 123-4567</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <a href="mailto:hello@glowsalon.com">hello@glowsalon.com</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Operating Hours -->
+            <div class="footer-column">
+                <h4 class="footer-heading">Opening Hours</h4>
+                <ul class="footer-list hours-list">
+                    <li><span>Monday</span> <span class="time">Closed</span></li>
+                    <li><span>Tue - Thu</span> <span class="time">10:00 AM - 7:00 PM</span></li>
+                    <li><span>Friday</span> <span class="time">9:00 AM - 8:00 PM</span></li>
+                    <li><span>Saturday</span> <span class="time">9:00 AM - 6:00 PM</span></li>
+                    <li><span>Sunday</span> <span class="time">10:00 AM - 4:00 PM</span></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Quick Links -->
+            <div class="footer-column">
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul class="footer-list link-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#stylists">Meet the Team</a></li>
+                    <li><a href="#gallery">Portfolio</a></li>
+                    <li><a href="#book">Book Appointment</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+      <!-- Copyright & Agency Credit Bottom -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 Glow Salon. All Rights Reserved.</p>
+            
+            <p class="agency-credit">
+                Designed & Developed by <a href="https://shadow15.in/" target="_blank" class="credit-link">Shadow15</a>
+            </p>
+
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <span class="divider">|</span>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
